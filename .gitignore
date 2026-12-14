@@ -1,0 +1,9 @@
+/data/
+*.zip
+/outputs/
+*.npz
+*.executed.ipynb
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+.DS_Store
